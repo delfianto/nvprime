@@ -1,5 +1,5 @@
 pkgname=nvprime
-pkgver=0.4.2
+pkgver=0.4.2.tc
 pkgrel=1
 pkgdesc='GPU and CPU tuning wrapper for Linux gaming'
 arch=('x86_64')

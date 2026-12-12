@@ -51,6 +51,7 @@ jobs:
         run: just test
 
   arch-package:
+    if: github.event_name == 'push' && github.ref_type == 'tag'
     runs-on: ubuntu-latest
     container:
       image: archlinux:base-devel
