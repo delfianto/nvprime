@@ -1,5 +1,3 @@
-# nvprime 0.4.3-1
-
 Initial proper Arch Linux package release.
 
 ## Install
