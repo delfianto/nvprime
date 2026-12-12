@@ -13,9 +13,6 @@ pkgbase = nvprime
 	depends = systemd
 	depends = dbus
 	optdepends = nvidia-utils: NVML support for NVIDIA GPUs
-	provides = nvprime-bin=0.4.3-1
-	conflicts = nvprime-bin
-	replaces = nvprime-bin
 	options = !strip
 	options = !debug
 	backup = etc/nvprime.toml
