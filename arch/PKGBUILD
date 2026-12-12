@@ -5,6 +5,7 @@ pkgdesc='GPU and CPU tuning wrapper for Linux gaming'
 arch=('x86_64')
 url='https://github.com/delfianto/nvprime'
 license=('MIT')
+groups=('tc')
 depends=('glibc' 'libgcc' 'systemd' 'dbus')
 makedepends=('cargo')
 optdepends=('nvidia-utils: NVML support for NVIDIA GPUs')

@@ -5,6 +5,7 @@ pkgbase = nvprime
 	url = https://github.com/delfianto/nvprime
 	install = nvprime.install
 	arch = x86_64
+	groups = tc
 	license = MIT
 	makedepends = cargo
 	depends = glibc
