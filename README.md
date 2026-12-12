@@ -36,7 +36,7 @@ If you previously installed a local systemd unit, review it before switching to 
 
 ### Build from source
 
-Source builds require Rust 1.100.0 or later.
+Source builds require Rust 1.100.1 or later.
 
 ```bash
 # Install binaries, system services, and start the daemon

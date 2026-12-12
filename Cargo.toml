@@ -2,7 +2,7 @@
 name = "nvprime"
 version = "0.4.2"
 edition = "2024"
-rust-version = "1.100.0"
+rust-version = "1.100.1"
 default-run = "nvprime"
 description = "Minimalist NVIDIA PRIME render offload wrapper with config support"
 license = "MIT"
