@@ -89,7 +89,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: nvprime-arch-x86_64
-          path: arch/nvprime-*.pkg.tar.zst
+          path: arch/pkg/nvprime-*.pkg.tar.zst
           if-no-files-found: error
           compression-level: 0
 
