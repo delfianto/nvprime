@@ -1,31 +1,15 @@
-Initial proper Arch Linux package release.
+Refresh Cargo dependencies, including zbus, and ship CPU-specific builds of the launcher and its D-Bus daemon.
 
-## Install
+## Arch Linux packages
 
-```bash
-sudo pacman -U nvprime-0.4.3-1-x86_64.pkg.tar.zst
-```
+| CPU tier | Asset suffix |
+| --- | --- |
+| Baseline x86-64 | `-x86_64.pkg.tar.zst` |
+| x86-64-v3 | `-x86_64_v3.pkg.tar.zst` |
+| x86-64-v4 | `-x86_64_v4.pkg.tar.zst` |
+| AMD Zen 4 | `-znver4-x86_64_v4.pkg.tar.zst` |
+| AMD Zen 5 | `-znver5-x86_64_v4.pkg.tar.zst` |
 
-## Package
+Choose the baseline package for stock Arch with its default architecture configuration. Use `pacman -U` with the package for your configured architecture. Verify your download with `SHA256SUMS`.
 
-- Package: `nvprime`
-- Version: `0.4.3-1`
-- Architecture: `x86_64`
-- Installs: /usr/bin/nvprime and /usr/bin/nvprimed
-- Package group: `tc`
-
-The package belongs to the `tc` group. To hold these locally built packages at their
-installed version, add this to `/etc/pacman.conf`:
-
-```ini
-IgnoreGroup = tc
-```
-
-## Contents
-
-- Installs the `nvprime` client and the privileged `nvprimed` D-Bus daemon.
-- Ships the systemd unit, D-Bus policy, and `/etc/nvprime.toml`; local config edits survive upgrades.
-
-## Notes
-
-See docs/installation.md for migration from a previous source install.
+[Full changelog](https://github.com/delfianto/nvprime/compare/v0.4.3...v0.4.4)

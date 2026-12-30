@@ -105,12 +105,23 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
+      - name: Check for a locally staged Arch release
+        id: release-source
+        shell: bash
+        run: |
+          subject=$(git tag --list "$GITHUB_REF_NAME" --format='%(contents:subject)')
+          if [[ "$subject" == "Arch packages staged locally" ]]; then
+            echo "local=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/download-artifact@v8
+        if: steps.release-source.outputs.local != 'true'
         with:
           name: nvprime-arch-x86_64
           path: artifacts
 
       - name: Publish Arch release asset
+        if: steps.release-source.outputs.local != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
